@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thekkady Trips | Premium Jeep Safari</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.3) 60%, #0d1a0d 100%);
+        }
+    </style>
+</head>
+<body class="bg-[#0d1a0d] font-sans text-gray-100 uppercase tracking-tight">
+
+    <!-- Navigation Bar with Centered Logo -->
+    <nav class="sticky top-0 z-50 bg-[#06241a]/95 backdrop-blur-md border-b border-green-900 py-2 px-6 shadow-2xl">
+        <div class="max-w-7xl mx-auto flex justify-between items-center relative">
+            
+            <!-- Left Side: Nav Links (Hidden on small mobile) -->
+            <div class="hidden md:flex space-x-6 text-[10px] font-bold tracking-[0.2em] text-gray-300">
+                <a href="#packages" class="hover:text-green-400 transition">EXPLORE</a>
+                <a href="tel:+91XXXXXXXXXX" class="hover:text-green-400 transition">CALL</a>
+            </div>
+
+            <!-- CENTER: YOUR LOGO "4" -->
+            <div class="flex-shrink-0">
+                <img src="images/4.png" alt="Thekkady Trips Logo" class="h-14 md:h-20 w-auto">
+            </div>
+
+            <!-- Right Side: WhatsApp Button -->
+            <div class="flex items-center">
+                <a href="https://wa.me/91XXXXXXXXXX" class="bg-green-600 text-white px-4 md:px-6 py-2 rounded-full text-[10px] font-black hover:bg-green-500 transition shadow-lg">
+                    <i class="fab fa-whatsapp mr-2 text-sm"></i>BOOK NOW
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[85vh] flex items-center justify-center overflow-hidden">
+        <img src="images/1.png" alt="Thekkady" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 hero-gradient"></div>
+        
+        <div class="relative text-center px-6 max-w-4xl">
+            <span class="bg-green-600/90 text-white text-[9px] font-bold px-4 py-1.5 rounded-full uppercase tracking-[0.3em] mb-6 inline-block shadow-lg">Thekkady's Finest Adventure</span>
+            <h1 class="text-5xl md:text-8xl font-black text-white mb-6 drop-shadow-2xl leading-none">INTO THE <span class="text-green-400">WILD</span></h1>
+            <p class="text-base md:text-xl text-gray-300 mb-10 max-w-xl mx-auto font-medium lowercase tracking-normal">Experience the raw beauty of Gavi and Periyar. Rugged 4x4 trails, misty hills, and wildlife spotting.</p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <a href="#packages" class="bg-green-600 text-white px-12 py-4 rounded-xl font-black shadow-2xl hover:bg-green-500 transition-all transform hover:-translate-y-1">OUR PACKAGES</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Trust Stats -->
+    <section class="py-10 px-6 bg-[#06241a] border-b border-white/5">
+        <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div><div class="text-2xl font-black text-green-400">10+</div><div class="text-[9px] text-gray-400 tracking-widest">DRIVERS</div></div>
+            <div><div class="text-2xl font-black text-green-400">4x4</div><div class="text-[9px] text-gray-400 tracking-widest">RUGGED</div></div>
+            <div><div class="text-2xl font-black text-green-400">GAVI</div><div class="text-[9px] text-gray-400 tracking-widest">TRAILS</div></div>
+            <div><div class="text-2xl font-black text-green-400">SAFE</div><div class="text-[9px] text-gray-400 tracking-widest">RIDES</div></div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-black text-white mb-4">Adventure Menu</h2>
+            <div class="h-1 w-20 bg-green-600 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <!-- Package 1 (Image 1) -->
+            <div class="bg-[#162916] rounded-[2rem] shadow-2xl overflow-hidden border border-white/5 group">
+                <div class="h-64 overflow-hidden">
+                    <img src="images/1.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-2xl font-bold mb-2">Gavi Jungle Drive</h3>
+                    <p class="text-gray-400 text-xs mb-6 lowercase tracking-normal">River crossings and deep forest exploration.</p>
+                    <a href="https://wa.me/91XXXXXXXXXX" class="block bg-green-700 py-3 rounded-xl font-bold">INQUIRE</a>
+                </div>
+            </div>
+
+            <!-- Package 2 (Image 2) -->
+            <div class="bg-[#1a140d] rounded-[2rem] shadow-2xl overflow-hidden border border-orange-500/20 group">
+                <div class="h-64 overflow-hidden">
+                    <img src="images/2.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-2xl font-bold mb-2 text-orange-400">Sunrise Peak</h3>
+                    <p class="text-gray-400 text-xs mb-6 lowercase tracking-normal">Witness the golden mist over the hills.</p>
+                    <a href="https://wa.me/91XXXXXXXXXX" class="block bg-orange-600 py-3 rounded-xl font-bold">BOOK SUNRISE</a>
+                </div>
+            </div>
+
+            <!-- Package 3 (Image 3) -->
+            <div class="bg-[#0a0a0a] rounded-[2rem] shadow-2xl overflow-hidden border border-white/5 group">
+                <div class="h-64 overflow-hidden opacity-70">
+                    <img src="images/3.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-2xl font-bold mb-2 text-green-500">Night Safari</h3>
+                    <p class="text-gray-500 text-xs mb-6 lowercase tracking-normal">Spot nocturnal wildlife under the stars.</p>
+                    <a href="https://wa.me/91XXXXXXXXXX" class="block bg-white/10 py-3 rounded-xl font-bold border border-white/10">EXPLORE NIGHT</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#05140d] text-white py-16 px-6 border-t border-white/5 text-center">
+        <img src="images/4.png" alt="Logo" class="h-16 mx-auto mb-6">
+        <div class="flex justify-center gap-8 text-3xl mb-8">
+            <a href="https://instagram.com/thekkadytrips" class="hover:text-green-500 transition"><i class="fab fa-instagram"></i></a>
+            <a href="tel:+91XXXXXXXXXX" class="hover:text-green-500 transition"><i class="fas fa-phone-alt"></i></a>
+        </div>
+        <p class="text-[9px] text-gray-700 uppercase tracking-[0.5em]">© 2026 Thekkady Trips. Premium Adventures.</p>
+    </footer>
+
+</body>
+</html>
